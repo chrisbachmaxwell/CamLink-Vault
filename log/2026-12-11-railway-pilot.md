@@ -1,0 +1,7 @@
+# 2026-12-11 Railway Mac pilot
+
+SDK 32bae43 on claude/camera-sdk-adapter-pattern-4pj5r8. Chris requested a Railway storefront, admin tools and user testing before his camera checks. https://medphoto-pilot-production.up.railway.app/ and /admin are a separate service from the relay. See apps/pilot-site/README.md. No photo upload to the site. Keep the key and office registry on the private persistent volume. Use office aliases only. This issuer is separate from the local office utility.
+
+The combined deploy exceeded upload limits. Switched to authenticated chunks with manifest verification and publishing disabled after upload. Fixed a form rejection caused by suppressing the same-origin login origin. Rechecked mobile layout, monthly and annual prices, both browser downloads, checksums, extraction and ad hoc signatures after redeploy. Apple silicon app opened Clinical with a trial, accepted a free replacement and end-access code and saved an original synthetic FTP photo byte for byte. Admin sign-out blocked access. Intel download passed the same photo transfer and save under Rosetta after increasing the initial launch timeout. Native Intel remains untested. Build, workspace suites and smoke and browser gates passed.
+
+Single Mac pilot. Testing only, unencrypted local transfers. No live billing. Changes take effect after applying a replacement. Not notarized. Normal Finder and Gatekeeper installation and physical cameras remain unverified. No clinical release.

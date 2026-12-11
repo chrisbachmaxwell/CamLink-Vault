@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-11 Railway Mac pilot
+
+Railway medphoto-pilot serves a public sales and download site and password-protected office manager. Mac pilot 0.21.0 includes Basic and accepts hosted Clinical trial and testing codes. Synthetic use only. No checkout or patient data on Railway. See [[log/2026-12-11-railway-pilot]].
+
 ## 2026-12-11 Testing offices and trial coupons
 
 Local office manager issues installation-specific signed trial coupons and free testing access for Basic or Clinical. Trial length is configurable. No Stripe or card required. The manager is separate from the receiving app. See [[log/2026-12-11-office-codes]].

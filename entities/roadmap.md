@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-11 Railway Mac pilot
+
+Test pilot camera setup on real hardware with synthetic images. Before general distribution obtain Developer ID and notarization, verify clean-Mac installation, address encryption and clinical launch gates, review hosted access lifecycle, backups, team sharing and payment setup. See [[log/2026-12-11-railway-pilot]].
+
 ## 2026-12-11 Testing offices and trial coupons
 
 Before paid deployment review hosted revocation, enrollment, licensing clock protection, treatment of Basic at expiry and the public installer. The offline replacement workflow depends on the office applying the replacement code. See [[log/2026-12-11-office-codes]].
