@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-11 Basic and Clinical plans
+
+Med Photo.command now opens the shared gallery for both Basic and Clinical. The local plan preview supports switching without reconnecting cameras. Stripe test adapter and operator dashboard built, live billing disabled. See [[log/2026-12-11-two-plans]].
+
 ## 2026-12-11 Camera setup in Basic
 
 Basic now separates adding a camera from changing a saved FTP camera’s Wi-Fi. The wizard uses the camera catalog, refreshes local receiver addresses and confirms a disk write for the selected login. See [[log/2026-12-11-basic-wifi]].

@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-11 Basic and Clinical plans
+
+Connect a Stripe sandbox and verify all four prices, upgrade, cancellation and renewal. Review account enrollment, signed offline access, billing policy, clinical isolation and signed installer integration before release. See [[log/2026-12-11-two-plans]].
+
 ## 2026-12-11 Camera setup in Basic
 
 Verify Basic New Wi-Fi on a physical R6 Mark II with two trusted networks. Keep the old profile, use test JPEGs and confirm only the selected login completes the transfer check. The earlier FTPS trial remains separate. See [[log/2026-12-11-basic-wifi]].
