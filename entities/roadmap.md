@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-11 Med Photo Basic
+
+Verify Basic with a physical camera and two computers on a trusted network using test photos. Review encryption, access, large libraries and packaging before any customer or clinical rollout. Reconcile the requested SDK branch with main before release. See [[log/2026-12-11-med-photo-basic]].
+
 ## 2026-11-09 DNS approval and installed version
 
 Chris approved the medphoto.pictureline.com Route53 zone charge; approval

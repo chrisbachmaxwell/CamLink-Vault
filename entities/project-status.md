@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-11 Med Photo Basic
+
+Basic now has a separate local photo library, camera setup, team PINs and original/ZIP downloads on the requested SDK branch. The clinic edition and installed app remain unchanged. See [[log/2026-12-11-med-photo-basic]].
+
 ## 2026-11-09 DNS approval and installed version
 
 Chris approved the medphoto.pictureline.com Route53 zone charge; approval
