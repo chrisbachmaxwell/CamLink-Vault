@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-11 Camera setup in Basic
+
+Basic now separates adding a camera from changing a saved FTP camera’s Wi-Fi. The wizard uses the camera catalog, refreshes local receiver addresses and confirms a disk write for the selected login. See [[log/2026-12-11-basic-wifi]].
+
 ## 2026-12-11 Med Photo Basic
 
 Basic now has a separate local photo library, camera setup, team PINs and original/ZIP downloads on the requested SDK branch. The clinic edition and installed app remain unchanged. See [[log/2026-12-11-med-photo-basic]].

@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-11 Camera setup in Basic
+
+Verify Basic New Wi-Fi on a physical R6 Mark II with two trusted networks. Keep the old profile, use test JPEGs and confirm only the selected login completes the transfer check. The earlier FTPS trial remains separate. See [[log/2026-12-11-basic-wifi]].
+
 ## 2026-12-11 Med Photo Basic
 
 Verify Basic with a physical camera and two computers on a trusted network using test photos. Review encryption, access, large libraries and packaging before any customer or clinical rollout. Reconcile the requested SDK branch with main before release. See [[log/2026-12-11-med-photo-basic]].
