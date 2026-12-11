@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-11 Testing offices and trial coupons
+
+Local office manager issues installation-specific signed trial coupons and free testing access for Basic or Clinical. Trial length is configurable. No Stripe or card required. The manager is separate from the receiving app. See [[log/2026-12-11-office-codes]].
+
 ## 2026-12-11 Basic and Clinical plans
 
 Med Photo.command now opens the shared gallery for both Basic and Clinical. The local plan preview supports switching without reconnecting cameras. Stripe test adapter and operator dashboard built, live billing disabled. See [[log/2026-12-11-two-plans]].

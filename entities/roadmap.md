@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-11 Testing offices and trial coupons
+
+Before paid deployment review hosted revocation, enrollment, licensing clock protection, treatment of Basic at expiry and the public installer. The offline replacement workflow depends on the office applying the replacement code. See [[log/2026-12-11-office-codes]].
+
 ## 2026-12-11 Basic and Clinical plans
 
 Connect a Stripe sandbox and verify all four prices, upgrade, cancellation and renewal. Review account enrollment, signed offline access, billing policy, clinical isolation and signed installer integration before release. See [[log/2026-12-11-two-plans]].
