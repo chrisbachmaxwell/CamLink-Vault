@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-12 Apple signing
+
+Complete Apple enrollment, install Developer ID Application with private key, configure the MedPhoto notarytool profile, run both real submissions and verify tickets and clean-Mac launch before announcing distribution. See apps/pilot-site/README.md. See [[log/2026-12-12-pilot-signing]].
+
 ## 2026-12-11 Railway Mac pilot
 
 Test pilot camera setup on real hardware with synthetic images. Before general distribution obtain Developer ID and notarization, verify clean-Mac installation, address encryption and clinical launch gates, review hosted access lifecycle, backups, team sharing and payment setup. See [[log/2026-12-11-railway-pilot]].

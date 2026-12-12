@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-12 Apple signing
+
+The pilot Mac release script requires Developer ID signing and Apple notarization by default. Local ad hoc builds are separate. Enrollment pending. The live 0.21.0 downloads are unchanged and not notarized. See [[log/2026-12-12-pilot-signing]].
+
 ## 2026-12-11 Railway Mac pilot
 
 Railway medphoto-pilot serves a public sales and download site and password-protected office manager. Mac pilot 0.21.0 includes Basic and accepts hosted Clinical trial and testing codes. Synthetic use only. No checkout or patient data on Railway. See [[log/2026-12-11-railway-pilot]].
