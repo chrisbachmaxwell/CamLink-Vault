@@ -1,6 +1,8 @@
 # project-status — WHAT IS DONE
 
 ## 2026-12-29 Mac USB bench
+R10 reached USB ready. Test 2 in draft #32 passed six synthetic checks. Physical writes and transfer still need verification.
+
 
 Draft SDK PR #32 (111bcc7) adds an isolated Canon USB prototype. Build and four synthetic tests passed. Network gates failed in the sandbox. Hardware pending. Unmerged and unreleased. See [[log/2026-12-29-usb-bench]].
 
