@@ -1,7 +1,7 @@
 # roadmap — WHAT IS LEFT
 
 ## 2026-12-29 Mac USB bench
-Use Test 2 to check ISO readback and one desk-object JPEG on the R10.
+First JPEG verified. Check ISO readback and repeat transfer in the same session.
 
 
 Verify real EOS USB exposure changes and card-preserving JPEG copies in the same session before buying Pi hardware. Repeat all six gates with sockets allowed. Separate from the clinical release. See [[log/2026-12-29-usb-bench]].
