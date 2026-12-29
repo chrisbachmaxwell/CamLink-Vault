@@ -1,7 +1,7 @@
 # roadmap — WHAT IS LEFT
 
 ## 2026-12-29 Mac USB bench
-ISO write and 37 transfers verified. Check aperture and shutter writes with JPEG metadata, then RAW support.
+ISO, aperture and shutter writes verified on R10. Next test CR3 transfer and RAW + JPEG pairing before evaluating a Linux USB bridge.
 
 
 Verify real EOS USB exposure changes and card-preserving JPEG copies in the same session before buying Pi hardware. Repeat all six gates with sockets allowed. Separate from the clinical release. See [[log/2026-12-29-usb-bench]].
