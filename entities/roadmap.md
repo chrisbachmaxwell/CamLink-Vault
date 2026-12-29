@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-29 Mac USB bench
+
+Verify real EOS USB exposure changes and card-preserving JPEG copies in the same session before buying Pi hardware. Repeat all six gates with sockets allowed. Separate from the clinical release. See [[log/2026-12-29-usb-bench]].
+
 ## 2026-11-09 DNS approval and installed version
 
 Chris approved the medphoto.pictureline.com Route53 zone charge; approval

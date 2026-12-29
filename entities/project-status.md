@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-29 Mac USB bench
+
+Draft SDK PR #32 (111bcc7) adds an isolated Canon USB prototype. Build and four synthetic tests passed. Network gates failed in the sandbox. Hardware pending. Unmerged and unreleased. See [[log/2026-12-29-usb-bench]].
+
 ## 2026-11-09 DNS approval and installed version
 
 Chris approved the medphoto.pictureline.com Route53 zone charge; approval
