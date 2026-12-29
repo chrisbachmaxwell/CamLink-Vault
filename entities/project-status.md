@@ -1,12 +1,10 @@
 # project-status — WHAT IS DONE
 
 ## 2026-12-29 Mac USB bench
-R10 reached USB ready. Test 2 in draft #32 passed six synthetic checks. ISO 100 to 200 confirmed. All 37 subsequent JPEGs decoded and reported ISO 200 in the same USB session.
-All three exposure writes verified by metadata on 13 additional R10 captures. See [[log/2026-12-29-usb-bench]].
 
+Test 3 in draft SDK PR #32 adds CR3 originals and RAW + JPEG pairing. Nine synthetic tests, the Mac bridge compile, a 32 MiB simulated pipe transfer and the workspace build passed. Network gates remain blocked. R10 RAW testing pending. Unmerged and unreleased.
 
-
-Draft SDK PR #32 (111bcc7) adds an isolated Canon USB prototype. Build and four synthetic tests passed. Network gates failed in the sandbox. Hardware pending. Unmerged and unreleased. See [[log/2026-12-29-usb-bench]].
+Test 2 verified ISO, aperture and shutter changes with 37 and 13 R10 JPEGs in successive USB sessions. See [[log/2026-12-29-usb-bench]].
 
 ## 2026-11-09 DNS approval and installed version
 

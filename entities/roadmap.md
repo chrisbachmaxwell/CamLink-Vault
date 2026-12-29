@@ -1,10 +1,8 @@
 # roadmap — WHAT IS LEFT
 
 ## 2026-12-29 Mac USB bench
-ISO, aperture and shutter writes verified on R10. Next test CR3 transfer and RAW + JPEG pairing before evaluating a Linux USB bridge.
 
-
-Verify real EOS USB exposure changes and card-preserving JPEG copies in the same session before buying Pi hardware. Repeat all six gates with sockets allowed. Separate from the clinical release. See [[log/2026-12-29-usb-bench]].
+Test 3 on a blank R10 card. Confirm one RAW-only capture and one RAW + JPEG capture yield three usable files, including one matching pair. Keep card originals. Repeat the six gates with sockets available before integration. Linux USB work remains separate. See [[log/2026-12-29-usb-bench]].
 
 ## 2026-11-09 DNS approval and installed version
 
