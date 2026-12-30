@@ -1,5 +1,15 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-30 USB desktop prototype
+
+Packaged a standalone Apple Silicon app on the isolated USB branch. Verified its demo in the native window and passed 36 focused tests. Hardware evidence remains limited to earlier R10 exposure changes and JPEG copies. Draft SDK PR #32 remains unmerged. See [[log/2026-12-30-usb-lab]].
+
+## 2026-12-29 Mac USB bench
+
+Test 3 in draft SDK PR #32 adds CR3 originals and RAW + JPEG pairing. Nine synthetic tests, the Mac bridge compile, a 32 MiB simulated pipe transfer and the workspace build passed. Network gates remain blocked. R10 RAW testing pending. Unmerged and unreleased.
+
+Test 2 verified ISO, aperture and shutter changes with 37 and 13 R10 JPEGs in successive USB sessions. See [[log/2026-12-29-usb-bench]].
+
 ## 2026-11-09 DNS approval and installed version
 
 Chris approved the medphoto.pictureline.com Route53 zone charge; approval

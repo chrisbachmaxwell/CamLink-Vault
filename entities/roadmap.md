@@ -1,5 +1,13 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-30 USB desktop prototype
+
+Use the single R10 walkthrough in tools/usb-bench/README.md. Check CR3 originals and pairs, presets, white balance, remote shutter, live view and cable recovery. Verify optional two-Mac operation separately, rerun workspace gates with sockets available and keep hardware design in its own conversation. See [[log/2026-12-30-usb-lab]].
+
+## 2026-12-29 Mac USB bench
+
+Test 3 on a blank R10 card. Confirm one RAW-only capture and one RAW + JPEG capture yield three usable files, including one matching pair. Keep card originals. Repeat the six gates with sockets available before integration. Linux USB work remains separate. See [[log/2026-12-29-usb-bench]].
+
 ## 2026-11-09 DNS approval and installed version
 
 Chris approved the medphoto.pictureline.com Route53 zone charge; approval
