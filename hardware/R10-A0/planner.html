@@ -1,0 +1,37 @@
+<!doctype html><html lang=en><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>MedPhoto · A0 planner</title>
+<style>
+body{background:#edf2f2;color:#162e39;font:16px/1.5 system-ui;margin:5% auto;max-width:980px;padding:0 4%}header,small{color:#006e68;font-weight:650;letter-spacing:.08em}h1{font-size:clamp(26px,4vw,44px);margin:8px 0}main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(350px,100%),1fr));gap:20px}section{background:white;border-radius:16px;padding:24px}h2{margin-top:0}label,div{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e0e8e8;padding:7px 0}input,select{border:1px solid #a6b9bc;padding:7px;font:inherit;border-radius:6px;width:100px;text-align:right}output{display:block;color:#006e68;font-size:26px;font-weight:bold;margin-top:20px}p{color:#50626b}b{font-variant-numeric:tabular-nums}button{font:inherit;padding:8px 14px;border:0;background:#16343e;color:white;border-radius:6px}
+</style>
+<header>MEDPHOTO &nbsp; / &nbsp; R10 &nbsp; + &nbsp; A0</header><h1>Power and production planner</h1>
+<p>Editable engineering assumptions in USD. Replace estimates with meter readings and supplier quotes.</p>
+<main><section><h2>Accessory runtime</h2>
+<label>Pack energy, Wh<input id=wh value=18.5></label>
+<label>Conversion efficiency, %<input id=eff value=85></label>
+<label>Reserve, %<input id=res value=15></label>
+<label>Idle load, W<input id=idle value=1></label>
+<label>Transfer load, W<input id=peak value=3></label>
+<label>Time transferring, %<input id=duty value=25></label>
+<label>Target hours<input id=goal value=8></label>
+<output id=life></output><div>Average power<b id=avg></b></div><div>Required nominal energy<b id=need></b></div>
+<p>Measure the complete accessory at the 5 V input. The camera uses its own battery. If you enter measured usable USB output Wh, set efficiency to 100% to avoid double counting losses.</p>
+</section><section><h2>Cost per unit</h2>
+<label>Batch size<select id=batch><option>1</option><option>100</option><option>1000</option></select></label>
+<article></article>
+<label>Yield, %<input id=yieldPct value=95></label>
+<label>One-time expenses, $<input id=nre value=0></label>
+<output id=unit></output><div>Before one-time expenses<b id=direct></b></div><div>Budget for good units<b id=total></b></div>
+<p>Changing batch resets part costs. One unit uses external power. Larger runs assume integrated power and a metal bridge. Add engineering, tooling and compliance quotes above. Excludes freight, taxes, warranty and margin.</p></section></main>
+<p><button onclick="location.reload()">Reset assumptions</button></p>
+<script>
+const el=s=>document.getElementById(s), val=s=>Number(el(s).value), usd=n=>n.toLocaleString('en-US',{style:'currency',currency:'USD'})
+const lines=['Compute board','Storage','Cabling and connectors','Power system','Shell and plate','Controls and electronics','Assembly, test and packaging']
+const prices=[[20,14,14,25,15,0,0],[20,10,7,22,34,15,18],[18,7,4,15,17,9,10]]
+function loadBatch(){document.querySelector('article').innerHTML=lines.map((s,i)=>'<label>'+s+'<input id=c'+i+' value='+prices[el('batch').selectedIndex][i]+'></label>').join('');calc()}
+function calc(){
+const power=val('idle')+(val('peak')-val('idle'))*val('duty')/100,k=val('eff')*(100-val('res'))/10000
+const cost=lines.reduce((n,s,i)=>n+val('c'+i),0)*100/val('yieldPct'),qty=val('batch'),all=qty*cost+val('nre')
+let ok=[...document.querySelectorAll('input')].every(e=>e.value.trim()&&Number.isFinite(+e.value)&&+e.value>=0)&&['eff','res','duty','yieldPct'].every(s=>val(s)<=100)&&power>0&&k>0&&val('yieldPct')>0
+for(let [key,v] of Object.entries({life:(val('wh')*k/power).toFixed(1)+' hours',avg:power.toFixed(2)+' W',need:(val('goal')*power/k).toFixed(1)+' Wh',unit:usd(all/qty)+' per unit',direct:usd(cost),total:usd(all)}))el(key).textContent=ok?v:'Check inputs'
+}
+el('batch').onchange=loadBatch;document.oninput=calc;loadBatch()
+</script></html>

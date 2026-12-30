@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-30 R10 accessory
+
+Measure EOS R10 socket, door, screen and cable clearance before metal. Test external power and Pi USB separately. Gate an integrated battery on real shift energy and thermal data. See [[log/2026-12-30-r10-hardware]].
+
 ## 2026-12-29 Mac USB bench
 
 Test 3 on a blank R10 card. Confirm one RAW-only capture and one RAW + JPEG capture yield three usable files, including one matching pair. Keep card originals. Repeat the six gates with sockets available before integration. Linux USB work remains separate. See [[log/2026-12-29-usb-bench]].

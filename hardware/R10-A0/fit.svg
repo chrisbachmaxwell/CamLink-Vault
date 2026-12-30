@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="215.9mm" height="279.4mm" viewBox="0 0 215.9 279.4">
+<defs>
+<pattern id="grid" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M5 0H0V5" fill="none" stroke="#d6dfe1" stroke-width=".23"/></pattern>
+<g id="outline" stroke="#182f3d" stroke-width=".28" fill="none">
+<rect width="90" height="56" rx="5" fill="url(#grid)"/>
+<circle cx="49" cy="11" r="3.5"/><path d="M44 11H54M49 6V16"/>
+<circle cx="28" cy="11" r="3.5" stroke-dasharray="1 1"/><path d="M24 11H32M28 7V15"/>
+</g></defs>
+<rect width="100%" height="100%" fill="white"/>
+<g font-family="Helvetica,Arial,sans-serif" fill="#182f3d" font-size="3.6">
+<text x="17" y="20" font-weight="bold" letter-spacing=".6" fill="#00766e">MEDPHOTO    /    HARDWARE     +     A0</text>
+<text x="17" y="34" font-size="8" font-weight="bold">Canon EOS R10 fit check</text>
+<text x="17" y="44">Print on US Letter at 100%. Measure the bar before cutting. Each grid square is 5 mm.</text>
+<path d="M17 51V55M17 53H67M67 51V55" stroke="#00766e" stroke-width=".5"/><text x="71" y="54">50 mm</text>
+<text x="17" y="68" font-weight="bold">01    CUTOUT   /   Lens toward top</text>
+<g transform="translate(17 74)"><use href="#outline"/><text x="39" y="20">CAMERA</text><text x="19" y="20">TRIPOD</text><text x="28" y="51">REAR   /   SCREEN</text></g>
+<g transform="translate(116 78)">
+<text font-weight="bold">View from above</text>
+<text y="8">Hold the cutout under the body.</text>
+<text y="14">Align the solid cross with the socket.</text>
+<text y="20">Keep the grip on your right.</text>
+<text y="29">Trace the open door and latch.</text>
+<text y="35">Mark where the screen swings.</text>
+<text y="41">Check the lens and port cover.</text>
+<text y="49" font-weight="bold" fill="#ae452b">Paper only. Do not fasten.</text></g>
+<text x="17" y="148" font-weight="bold">02    PACKAGING   /   90 × 56 × 18 mm</text>
+<g transform="translate(17 155)"><use href="#outline"/>
+<rect x="2" y="21" width="86" height="2" fill="#182f3d"/>
+<rect x="12.5" y="25" width="65" height="30" rx="2" fill="#d9f1eb" stroke="#00766e" stroke-width=".4"/>
+<text x="25" y="39" font-weight="bold">Pi Zero 2 W   /   65 × 30</text><text x="25" y="48">USB and power exit here</text>
+<path d="M47 50v9m-2 -2l2 2 2 -2M65 50v9m-2 -2l2 2 2 -2" stroke="#00766e" fill="none" stroke-width=".5"/></g>
+<g transform="translate(116 159)">
+<text font-weight="bold">Record in millimetres</text>
+<text y="10">Socket to front edge</text><text y="21">Socket to rear edge</text><text y="32">Socket to door sweep</text><text y="43">USB centre above base</text>
+<path d="M47 11H80M47 22H80M47 33H80M47 44H80" stroke="#718991" stroke-width=".25"/></g>
+<path d="M17 227H198" stroke="#182f3d" stroke-width=".3"/>
+<text x="17" y="237" font-weight="bold">03    BEFORE METAL</text>
+<text x="17" y="246">Confirm the tripod plate clears the door too. Check plug bodies with an 18 mm spacer in place.</text>
+<text x="17" y="253">Both hole locations are provisional. The dashed target is a separate lower socket on the future bridge.</text>
+<text x="17" y="263" fill="#00766e">FIT STUDY ONLY    /    NO LOAD    /    NO INTERNAL CELL</text>
+</g></svg>

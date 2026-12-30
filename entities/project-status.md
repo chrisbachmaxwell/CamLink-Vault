@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-30 R10 accessory
+
+Hardware study A0 includes printable envelope CAD, a scale template, power and cost planner and bench procedure in hardware/R10-A0. No physical fit or Linux USB claims. See [[log/2026-12-30-r10-hardware]].
+
 ## 2026-12-29 Mac USB bench
 
 Test 3 in draft SDK PR #32 adds CR3 originals and RAW + JPEG pairing. Nine synthetic tests, the Mac bridge compile, a 32 MiB simulated pipe transfer and the workspace build passed. Network gates remain blocked. R10 RAW testing pending. Unmerged and unreleased.
