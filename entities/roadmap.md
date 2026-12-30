@@ -2,6 +2,8 @@
 
 ## 2026-12-30 R10 accessory
 
+Next print a camera interface gauge before committing to the complete battery enclosure. Confirm printer, nozzle, board and pack dimensions before finalizing clearances.
+
 Measure EOS R10 socket, door, screen and cable clearance before metal. Test external power and Pi USB separately. Gate an integrated battery on real shift energy and thermal data. See [[log/2026-12-30-r10-hardware]].
 
 ## 2026-12-29 Mac USB bench

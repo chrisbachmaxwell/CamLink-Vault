@@ -2,6 +2,8 @@
 
 ## 2026-12-30 R10 accessory
 
+Chris has a 3D printer. FreeCAD is recommended for the next mechanical model, with Blender optional for visualization. A0 remains the only printable revision.
+
 Hardware study A0 includes printable envelope CAD, a scale template, power and cost planner and bench procedure in hardware/R10-A0. No physical fit or Linux USB claims. See [[log/2026-12-30-r10-hardware]].
 
 ## 2026-12-29 Mac USB bench
