@@ -1,5 +1,9 @@
 # project-status — WHAT IS DONE
 
+## 2026-12-30 Pi 4 bench decision
+
+Chris selected Raspberry Pi 4 Model B for the R10 desk test. Plan for 2 GB RAM, mains power, 64 GB microSD and USB-A to USB-C data. The A0 Zero 2 W model below is historical. See [[log/2026-12-30-r10-hardware]].
+
 ## 2026-12-30 R10 accessory
 
 Chris has a 3D printer. FreeCAD is recommended for the next mechanical model, with Blender optional for visualization. A0 remains the only printable revision.

@@ -1,5 +1,9 @@
 # roadmap — WHAT IS LEFT
 
+## 2026-12-30 Pi 4 bench decision
+
+Defer all printing. First prepare Pi 4 Linux USB support separately from the Mac prototype, then verify test-object captures on the card and local transfers over both Wi-Fi bands. Rework A0 dimensions only after bench results. See [[log/2026-12-30-r10-hardware]].
+
 ## 2026-12-30 R10 accessory
 
 Next print a camera interface gauge before committing to the complete battery enclosure. Confirm printer, nozzle, board and pack dimensions before finalizing clearances.
